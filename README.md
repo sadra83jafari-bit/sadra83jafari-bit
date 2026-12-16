@@ -14,7 +14,7 @@ Frontend developer
 
 * 🌍  I'm based in iran-isfahan
 * ✉️  You can contact me at [sadra78jafari@gmail.com](mailto:sadra78jafari@gmail.com)
-* 🧠  I'm currently learning React - Next.JS
+* 🧠  I'm currently learning react - next.js
 * 👥  I'm looking to collaborate on توسعه فرانت‌اند، طراحی واکنش‌گرای وب‌سایت، و همکاری در پروژه‌های HTML، CSS و JavaScript.
 
 <p align="left">
