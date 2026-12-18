@@ -30,11 +30,15 @@ src="https://img.shields.io/github/followers/sadra83jafari-bit?logo=github&style
 
 <b>My GitHub Stats</b>
 
-<a href="http://www.github.com/sadra83jafari-bit"><img src="https://github-readme-stats.vercel.app/api?username=sadra83jafari-bit&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=000000&hide_border=true&show_icons=true" alt="sadra83jafari-bit's GitHub stats" /></a>
+<a href="http://www.github.com/sadra83jafari-bit">
+<img src="https://github-readme-stats.vercel.app/api?username=sadra83jafari-bit&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=000000&hide_border=true&show_icons=true" alt="sadra83jafari-bit's GitHub stats" />
+</a>
 
 <a href="http://www.github.com/sadra83jafari-bit"><img src="https://github-readme-streak-stats.herokuapp.com/?user=sadra83jafari-bit&stroke=ffffff&background=000000&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
 
-<a href="https://github.com/sadra83jafari-bit" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sadra83jafari-bit&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=000000&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+<a href="https://github.com/sadra83jafari-bit">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sadra83jafari-bit&layout=compact&langs_count=10&size_weight=0.5&count_weight=0.5&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=000000&hide_border=true&locale=en&custom_title=Top%20Languages" alt="Top Languages" />
+</a>
 
 <b>Top Repositories</b>
 
